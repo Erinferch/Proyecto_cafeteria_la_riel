@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cafe-riel-backend
+  namespace: cafe-riel
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cafe-riel-backend
+  template:
+    metadata:
+      labels:
+        app: cafe-riel-backend
+    spec:
+      containers:
+        - name: backend
+          image: cafe-riel-backend:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 4000
+          envFrom:
+            - configMapRef:
+                name: cafe-riel-config
+            - secretRef:
+                name: cafe-riel-secret
+          volumeMounts:
+            - name: uploads
+              mountPath: /app/uploads
+      volumes:
+        - name: uploads
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: cafe-riel-backend
+  namespace: cafe-riel
+spec:
+  selector:
+    app: cafe-riel-backend
+  ports:
+    - port: 4000
+      targetPort: 4000
+  type: LoadBalancer

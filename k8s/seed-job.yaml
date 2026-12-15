@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: cafe-riel-seed
+  namespace: cafe-riel
+spec:
+  backoffLimit: 4
+  template:
+    spec:
+      restartPolicy: OnFailure
+      containers:
+        - name: seed
+          image: cafe-riel-backend:latest
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "-c", "node dist/seed.js && node dist/seed-menu.js"]
+          envFrom:
+            - configMapRef:
+                name: cafe-riel-config
+            - secretRef:
+                name: cafe-riel-secret

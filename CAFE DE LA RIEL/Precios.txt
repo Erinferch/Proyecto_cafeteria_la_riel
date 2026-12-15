@@ -1,0 +1,124 @@
+MENÚ - EL CAFÉ DE LA RIEL
+=========================
+
+CAFÉ DE ESPECIALIDAD
+--------------------
+- Capuchino: 18
+- Americano: 16
+- Expreso: 16
+- Affogato de café (+1 porción de helado): 18
+- Americano helado: 17
+- Capuchino helado: 18
+
+BEBIDAS CALIENTES
+-----------------
+- Café destilado: 7
+- Café eco: (Sin precio)
+- Chocolate: 7
+- Sultana: 7
+- Té: 7
+- Té verde: 7
+
+PREPARACIONES C/ LECHE
+----------------------
+- Café c/ leche: 9
+- Chocolate c/ leche: 9
+- Manzanilla c/ leche: 9
+- Té c/ leche: 9
+- Solo leche: 9
+
+INFUSIONES
+----------
+- Durazno: 7
+- Piña: 7
+- Manzana: (Sin precio)
+- Trimate: 7
+- Manzanilla: 7
+- Anís: 7
+- Cedrón: 7
+- Boldo: (Sin precio)
+- Naranja: 7
+- Toronja: 7
+- Flor de jamaica: 7
+- Yerba luiza: (Sin precio)
+- Coca: (Sin precio)
+
+JUGOS CON LECHE
+---------------
+- Durazno: 11
+- Frutilla: 11
+- Mango: 11
+- Maracuyá: (Sin precio)
+- Arándanos: 11
+- Papaya: 11
+- Plátano: 11
+- Piña: 11
+
+JUGOS CON AGUA
+--------------
+- Limón: 8
+- Lima: 8
+- Naranja: 8
+- Tamarindo: (Sin precio)
+- Manzana verde: 8
+- Tumbo: (Sin precio)
+- Carambola: (Sin precio)
+- Limón mandarina: (Sin precio)
+- De sandía: (Sin precio)
+- Toronja (escrito a mano): 8
+
+JUGOS ENERGÉTICOS
+-----------------
+- Pepino - apio - limón - manzana - agua: 13
+- Piña - remolacha - cúrcuma - agua: 13
+- Naranja - espinaca - cúrcuma - agua: 13
+- Papaya - linaza - avena - agua: 13
+- Arándanos - plátano - avena - leche: 13
+- Plátano - fresas - wilcaparu - leche: 13
+- Papaya - plátano - kañawa - leche: 13
+- Manzana - fresas - avena - leche: 13
+
+SANDWICHES
+----------
+- Jamón y queso (jamón, queso mozzarella, pan molde): 9
+- Pollo + tomate - mayonesa - mostaza: 8
+- Carne molida + tomate - mayonesa - mostaza: 8
+- Palta + tomate: 8
+- Huevo + tomate - mayonesa - mostaza: 8
+- Carne fría + tomate - mayonesa - mostaza: 7
+
+PANES
+-----
+- 2 unidades de pan tostado y mantequilla: 5
+- 2 unidades de pan tostado y mermelada: 5
+- 2 unidades de pan tostado y dulce de leche: 5
+- Pan c/ mantequilla: 4
+- Pan c/ mermelada: 4
+- Pan c/ dulce de leche: 4
+
+QUEQUES
+-------
+- Queque con porción de helado: 7
+- Queque (naranja - limón - chocolate - choclo - coco - plátano): 5
+
+PANQUEQUES
+----------
+- 2 unidades de panqueque + dulce de leche + leche condensada o miel de maple: 9
+- 2 unidades de panqueque + platanitos + gelatina + dulce de leche + leche condensada o miel de maple: 12
+- 2 unidades de panqueque + platanitos + gelatina + 1 porción de helado + dulce de leche + leche condensada o miel de maple: 14
+
+FRAPÉS
+------
+- De Oreo (+ café + chocolate + leche + hielo + galleta + grajeas y sirope): 17
+- De Moca Café (chocolate + leche + hielo + azúcar + galletas + grajeas y sirope): 16
+- Frutilla (+ leche + hielo + galletas + grajeas y sirope): 16
+- Mango (+ leche + hielo + galletas + grajeas y sirope): 17
+- Maracuyá (+ leche + hielo + galletas + grajeas y sirope): (Sin precio)
+- Limón (+ leche + hielo + galletas + grajeas): 16
+
+MILK SHAKE
+----------
+- De Oreo (+ helado de chocolate + leche + hielo + azúcar + galleta + grajeas y sirope): (Sin precio)
+- Mocachocolate (+ helado de dulce de leche + leche + hielo + azúcar + galleta + grajeas y sirope): (Sin precio)
+- De Fresa (+ helado de frutilla + leche + hielo + azúcar + galleta + grajeas y sirope): (Sin precio)
+- Banana-Chocolate (+ café + helado de vainilla + leche + galletas + grajeas y sirope): (Sin precio)

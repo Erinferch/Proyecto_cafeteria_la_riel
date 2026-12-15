@@ -1,0 +1,88 @@
+Capuchino — sin cambios (imagen válida); requiere precio
+Capuchino helado — sin cambios (imagen válida); requiere precio
+Expreso — sin cambios (imagen válida); requiere precio
+Café destilado — sin cambios (imagen válida); requiere precio
+Café eco — sin imagen en Cloudinary; sin imagen válida
+Café con leche — sin cambios (imagen válida); requiere precio
+Té — sin cambios (imagen válida); requiere precio
+Té verde — sin cambios (imagen válida); requiere precio
+Chocolate — sin cambios (imagen válida); requiere precio
+Sultana — sin cambios (imagen válida); requiere precio
+Infusión de durazno — sin cambios (imagen válida); requiere precio
+Infusión de piña — sin cambios (imagen válida); requiere precio
+Infusión de manzana — sin cambios (imagen válida); requiere precio
+Infusión de trimate — sin cambios (imagen válida); requiere precio
+Infusión de manzanilla — sin cambios (imagen válida); requiere precio
+Infusión de anís — sin cambios (imagen válida); requiere precio
+Infusión de cedrón — sin cambios (imagen válida); requiere precio
+Infusión de boldo — sin cambios (imagen válida); requiere precio
+Infusión de naranja — sin cambios (imagen válida); requiere precio
+Infusión de toronja — sin cambios (imagen válida); requiere precio
+Infusión de flor de jamaica — sin cambios (imagen válida); requiere precio
+Infusión de yerba luisa — sin cambios (imagen válida); requiere precio
+Infusión de coca — sin cambios (imagen válida); requiere precio
+Chocolate con leche — sin cambios (imagen válida); requiere precio
+Manzanilla con leche — sin cambios (imagen válida); requiere precio
+Té con leche — sin cambios (imagen válida); requiere precio
+Solo leche — sin cambios (imagen válida); requiere precio
+Sándwich de jamón y queso — sin cambios (imagen válida); requiere precio
+Sándwich de pollo — sin cambios (imagen válida); requiere precio
+Sándwich de carne molida — sin cambios (imagen válida); requiere precio
+Sándwich de palta — sin cambios (imagen válida); requiere precio
+Sándwich de huevo — sin cambios (imagen válida); requiere precio
+Sándwich de carne fría — sin cambios (imagen válida); requiere precio
+Pan tostado con mantequilla — sin cambios (imagen válida); requiere precio
+Pan tostado con mermelada — sin cambios (imagen válida); requiere precio
+Pan tostado con dulce de leche — sin cambios (imagen válida); requiere precio
+Pan con mantequilla — sin imagen en Cloudinary; sin imagen válida
+Pan con mermelada — sin imagen en Cloudinary; sin imagen válida
+Pan con dulce de leche — sin imagen en Cloudinary; sin imagen válida
+Queque con porción de helado — sin cambios (imagen válida); requiere precio
+Queque de naranja — sin imagen en Cloudinary; sin imagen válida
+Queque de limón — sin imagen en Cloudinary; sin imagen válida
+Queque de chocolate — sin imagen en Cloudinary; sin imagen válida
+Queque de choclo — sin imagen en Cloudinary; sin imagen válida
+Queque de coco — sin imagen en Cloudinary; sin imagen válida
+Queque de plátano — sin imagen en Cloudinary; sin imagen válida
+Panqueques con dulce de leche — sin imagen en Cloudinary; sin imagen válida
+Panqueques con plátanos y gelatina — sin cambios (imagen válida); requiere precio
+Panqueques con plátanos, gelatina y helado — sin cambios (imagen válida); requiere precio
+Frappé de Oreo — sin imagen en Cloudinary; sin imagen válida
+Frappé de moca café — sin imagen en Cloudinary; sin imagen válida
+Frappé de frutilla — sin imagen en Cloudinary; sin imagen válida
+Frappé de mango — sin imagen en Cloudinary; sin imagen válida
+Frappé de maracuyá — sin imagen en Cloudinary; sin imagen válida
+Frappé de limón — sin imagen en Cloudinary; sin imagen válida
+Milk shake de Oreo — sin imagen en Cloudinary; sin imagen válida
+Milk shake de mocachocolate — sin imagen en Cloudinary; sin imagen válida
+Milk shake de fresa — sin imagen en Cloudinary; sin imagen válida
+Milk shake de banana-chocolate — sin imagen en Cloudinary; sin imagen válida
+Jugo de durazno con leche — sin cambios (imagen válida); requiere precio
+Jugo de frutilla con leche — sin cambios (imagen válida); requiere precio
+Jugo de mango con leche — sin cambios (imagen válida); requiere precio
+Jugo de maracuyá con leche — sin cambios (imagen válida); requiere precio
+Jugo de arándanos con leche — sin cambios (imagen válida); requiere precio
+Jugo de papaya con leche — sin cambios (imagen válida); requiere precio
+Jugo de plátano con leche — sin cambios (imagen válida); requiere precio
+Jugo de piña con leche — sin cambios (imagen válida); requiere precio
+Jugo de limón con agua — sin cambios (imagen válida); requiere precio
+Jugo de lima con agua — sin cambios (imagen válida); requiere precio
+Jugo de naranja con agua — sin cambios (imagen válida); requiere precio
+Jugo de tamarindo con agua — sin imagen en Cloudinary; sin imagen válida
+Jugo de manzana verde con agua — sin cambios (imagen válida); requiere precio
+Jugo de tumbo con agua — sin imagen en Cloudinary; sin imagen válida
+Jugo de carambola con agua — sin cambios (imagen válida); requiere precio
+Jugo de limón mandarina con agua — sin imagen en Cloudinary; sin imagen válida
+Jugo de sandía con agua — sin cambios (imagen válida); requiere precio
+Energético: pepino, apio, limón y manzana — sin imagen en Cloudinary; sin imagen válida
+Energético: piña, remolacha y cúrcuma — sin imagen en Cloudinary; sin imagen válida
+Energético: naranja, espinaca y cúrcuma — sin imagen en Cloudinary; sin imagen válida
+Energético: papaya, linaza y avena — sin imagen en Cloudinary; sin imagen válida
+Energético: arándanos, plátano y avena — sin imagen en Cloudinary; sin imagen válida
+Energético: plátano, fresas y wilcaparu — sin imagen en Cloudinary; sin imagen válida
+Energético: papaya, plátano y kañawa — sin imagen en Cloudinary; sin imagen válida
+Energético: manzana, fresas y avena — sin imagen en Cloudinary; sin imagen válida
+Americano Helado — link sin producto coincidente; pendiente
+Americano — link sin producto coincidente; pendiente
+Rodaja de queque — link sin producto coincidente; pendiente
+Plato de panqueques — link sin producto coincidente; pendiente
