@@ -101,6 +101,33 @@ Para entregar una URL pública, sube este repositorio a GitHub y conecta el
 repositorio con Render, Railway, Fly.io, Vercel u otro proveedor. No coloques
 contraseñas reales en GitHub: usa las variables secretas del proveedor.
 
+### Backend en Render
+
+El archivo `render.yaml` crea el backend NestJS y una base PostgreSQL
+administrada. En Render selecciona **New → Blueprint**, conecta este
+repositorio y elige la rama `main`. Completa las variables marcadas como
+`sync: false`:
+
+```env
+CORS_ORIGIN=https://frontend-seven-roan-24.vercel.app
+FRONTEND_URL=https://frontend-seven-roan-24.vercel.app
+SMTP_USER=...
+SMTP_PASS=...
+SMTP_FROM=...
+CLOUDINARY_CLOUD_NAME=...
+CLOUDINARY_API_KEY=...
+CLOUDINARY_API_SECRET=...
+```
+
+Cuando Render entregue la URL, por ejemplo
+`https://cafe-riel-backend.onrender.com`, configura en Vercel:
+
+```env
+VITE_API_URL=https://cafe-riel-backend.onrender.com/api
+```
+
+Después redeploya el frontend en Vercel.
+
 ## Funcionalidades
 
 | Módulo | Descripción |
