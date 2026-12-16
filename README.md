@@ -71,63 +71,6 @@ Abre `http://localhost:5173`. La API queda disponible en
 El contenedor del backend ejecuta los seeds iniciales de forma idempotente
 antes de iniciar la API.
 
-## Publicación en internet
-
-El frontend y backend deben publicarse como servicios separados porque
-`VITE_API_URL` se incorpora durante el build del frontend.
-
-Variables mínimas del frontend:
-
-```env
-VITE_API_URL=https://TU-BACKEND/api
-```
-
-Variables mínimas del backend:
-
-```env
-NODE_ENV=production
-DATABASE_URL=postgresql://...
-JWT_SECRET=un-secreto-largo-y-aleatorio
-CORS_ORIGIN=https://TU-FRONTEND
-FRONTEND_URL=https://TU-FRONTEND
-COOKIE_SECURE=true
-```
-
-También deben configurarse SMTP para recuperación de contraseña y Cloudinary
-si se utilizarán imágenes. Los manifiestos de Kubernetes y sus instrucciones
-están en `k8s/README.md`.
-
-Para entregar una URL pública, sube este repositorio a GitHub y conecta el
-repositorio con Render, Railway, Fly.io, Vercel u otro proveedor. No coloques
-contraseñas reales en GitHub: usa las variables secretas del proveedor.
-
-### Backend en Render
-
-El archivo `render.yaml` crea el backend NestJS y una base PostgreSQL
-administrada. En Render selecciona **New → Blueprint**, conecta este
-repositorio y elige la rama `main`. Completa las variables marcadas como
-`sync: false`:
-
-```env
-CORS_ORIGIN=https://frontend-seven-roan-24.vercel.app
-FRONTEND_URL=https://frontend-seven-roan-24.vercel.app
-SMTP_USER=...
-SMTP_PASS=...
-SMTP_FROM=...
-CLOUDINARY_CLOUD_NAME=...
-CLOUDINARY_API_KEY=...
-CLOUDINARY_API_SECRET=...
-```
-
-Cuando Render entregue la URL, por ejemplo
-`https://cafe-riel-backend.onrender.com`, configura en Vercel:
-
-```env
-VITE_API_URL=https://cafe-riel-backend.onrender.com/api
-```
-
-Después redeploya el frontend en Vercel.
-
 ## Funcionalidades
 
 | Módulo | Descripción |
