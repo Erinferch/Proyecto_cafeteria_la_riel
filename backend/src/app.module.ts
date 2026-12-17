@@ -16,22 +16,23 @@ import { ReportesModule } from './reportes/reportes.module';
 import { MenuModule } from './menu/menu.module';
 import { OrdenesModule } from './ordenes/ordenes.module';
 import { CloudinaryModule } from './cloudinary/cloudinary.module';
+import { HealthController } from './health.controller';
 
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
+    
     TypeOrmModule.forRootAsync({
       inject: [ConfigService],
       useFactory: (c: ConfigService) => ({
         type: 'postgres' as const,
         url: c.getOrThrow<string>('DATABASE_URL'),
         autoLoadEntities: true,
-        // synchronize crea/actualiza las tablas a partir de las entidades (útil en desarrollo)
-        synchronize: true,
-        // Fechas y horas de las ventas en hora de Bolivia
+        synchronize: false,
         extra: { options: '-c timezone=America/La_Paz' },
       }),
     }),
+
     AuthModule, UsuariosModule, CategoriasModule, ProductosModule, InsumosModule, VentasModule, OrdenesModule, ReportesModule, MenuModule, CloudinaryModule,
   ],
   providers: [
@@ -39,5 +40,6 @@ import { CloudinaryModule } from './cloudinary/cloudinary.module';
     { provide: APP_GUARD, useClass: RolesGuard },     // valida rol
     { provide: APP_FILTER, useClass: DbExceptionFilter },
   ],
+  controllers: [HealthController],
 })
 export class AppModule {}
